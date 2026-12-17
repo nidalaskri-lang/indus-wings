@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book flight | Indus Wings</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/three.min.js"></script>
+<script defer src="js/textures.js"></script>
+<script defer src="js/suite.js"></script>
+<script defer src="js/scene3d.js"></script>
+</head>
+<body class="booking">
+<header class="top">
+<a class="logo" href="index.html"><span class="wing" aria-hidden="true"><i></i></span>Indus Wings</a>
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<nav>
+<a href="index.html">Home</a>
+<a href="booking.html" aria-current="page">Book flight</a>
+<a href="tickets.html">My tickets</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+<a href="index.html">← Change search</a>
+<h1 id="route"></h1>
+<p id="flightDate"></p>
+<div id="flights" class="grid"></div>
+<section id="cabin" hidden>
+<div class="mapTools">
+<button id="exitMap">← Flights</button>
+<h2>Choose a seat</h2>
+<p class="legend"><i class="first"></i>First <i class="business"></i>Business <i class="economy"></i>Economy <i class="taken"></i>Taken</p>
+<button id="toggle" hidden>2D seat map</button>
+</div>
+<div id="viewport">
+<div class="scroll"><div id="plane"></div></div>
+<div id="pass" hidden></div>
+<div id="classcard" hidden></div>
+<div id="classChoice" hidden>
+  <span id="classPrompt" role="status"></span>
+  <button id="allSeats">All seats</button>
+</div>
+</div>
+</section>
+<dialog id="modal"><form id="passenger" novalidate>
+<h2>Passenger details</h2>
+<label>Full name<input id="name"></label>
+<label>CNIC<input id="cnic" placeholder="36302-1234567-1"></label>
+<label>Mobile<input id="phone" placeholder="03001234567"></label>
+<label>Email<input id="email" type="email"></label>
+<p class="error" id="perr"></p>
+<button>Confirm booking</button> <button type="button" id="close" class="ghost">Cancel</button>
+</form></dialog>
+</main>
+<script src="js/window.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

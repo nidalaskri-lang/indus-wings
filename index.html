@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Indus Wings</title>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body class="index">
+<header class="top">
+<a class="logo" href="index.html"><span class="wing" aria-hidden="true"><i></i></span>Indus Wings</a>
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<nav>
+<a href="index.html" aria-current="page">Home</a>
+<a href="booking.html">Book flight</a>
+<a href="tickets.html">My tickets</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+<section class="sky">
+<div class="intro">
+<p class="eyebrow">Domestic flights · Pakistan</p>
+<h1>Pick your seat<br>above the clouds.</h1>
+</div>
+<form id="search" novalidate>
+<label>From<select id="from"></select></label>
+<button type="button" id="swap" aria-label="Swap cities">⇄</button>
+<label>To<select id="to"></select></label>
+<label>Departure<input type="date" id="date"></label>
+<button>Search flights &nbsp; →</button>
+<p class="error" id="serr" role="alert"></p>
+</form></section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
